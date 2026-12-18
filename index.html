@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI辅助老年人运动教育科研管理系统</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-mark">研</div>
+        <div>
+          <p class="brand-kicker">科研管理系统</p>
+          <h1>AI辅助老年人运动教育</h1>
+        </div>
+      </div>
+      <nav class="nav" id="nav" aria-label="功能导航"></nav>
+      <div class="sidebar-foot">
+        <p>数据保存在本机浏览器</p>
+        <p>无需服务器与数据库</p>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="打开导航">菜单</button>
+        <div>
+          <p class="eyebrow" id="pageEyebrow">科研管理</p>
+          <h2 id="pageTitle">研究总览</h2>
+        </div>
+        <div class="topbar-meta">
+          <span id="todayLabel"></span>
+          <span class="save-pill" id="savePill">尚未改动</span>
+        </div>
+      </header>
+      <section class="content" id="content"></section>
+    </div>
+  </div>
+
+  <div class="overlay" id="overlay" hidden></div>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-head">
+        <h3 id="modalTitle">新增记录</h3>
+        <button class="icon-btn" id="modalClose" type="button" aria-label="关闭">×</button>
+      </div>
+      <form id="recordForm" class="form-grid"></form>
+      <div class="modal-actions">
+        <button class="btn btn-ghost" id="modalCancel" type="button">取消</button>
+        <button class="btn btn-primary" id="modalSave" type="submit" form="recordForm">保存记录</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/app.js"></script>
+</body>
+</html>
